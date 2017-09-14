@@ -45,7 +45,7 @@ crisscross.ImpersonateLoggedOnUser
 - CrissCross can either run the reports as the logged in user, or run as a fixed user. Turning off
 Impersonation and using a Fixed User is easier to get started with, but turning Impersonation on makes
 CrissCross more useful. Note that Impersonation works best when CrissCross is running on the SSRS
-server itself. See [Impersonation Mode]() for more details.
+server itself. See [Impersonation Mode](Impersonation-Mode) for more details.
 
 crisscross.FixedSsrsUsername
 crisscross.FixedSsrsDomain
