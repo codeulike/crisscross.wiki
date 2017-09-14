@@ -4,7 +4,7 @@ CrissCross Documentation:
 
 [Screenshots](Screenshots)
 
-Changelog
+[Changelog](Changelog)
 
 Further notes:
 web.config settings -- Impersonation Mode -- IIS Web Gardens -- Caching -- Styles/CSS -- Date Formats -- ExtraConfig -- Empty Equivalent Values -- Dependant Parameters -- Slow Browser Mode -- SSRS 2005 -- Logging
