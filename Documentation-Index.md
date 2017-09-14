@@ -1,8 +1,8 @@
 CrissCross Documentation:
 
-Getting Started
+[Getting Started](Getting-Started)
 
-Screenshots
+[Screenshots](Screenshots)
 
 Changelog
 
