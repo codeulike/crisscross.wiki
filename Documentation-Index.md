@@ -7,6 +7,7 @@ CrissCross Documentation:
 [Changelog](Changelog)
 
 Further notes:
-web.config settings -- Impersonation Mode -- IIS Web Gardens -- Caching -- Styles/CSS -- Date Formats -- ExtraConfig -- Empty Equivalent Values -- Dependant Parameters -- Slow Browser Mode -- SSRS 2005 -- Logging
+
+[web.config settings](web.config-settings) -- Impersonation Mode -- IIS Web Gardens -- Caching -- Styles/CSS -- Date Formats -- ExtraConfig -- Empty Equivalent Values -- Dependant Parameters -- Slow Browser Mode -- SSRS 2005 -- Logging
 
 If you need a test SSRS server to connect to: Setting up a Test Server
