@@ -12,7 +12,9 @@ Then publish the CrissCross Web App project to a temp folder from where you can 
 - check the 'Include files from the App_Data folder' box.
 
 1b) If you downloaded the zipped codeplex download, there is already a built/published version
-in the 'PublishedWebApp' folder
+in the 'PublishedWebApp' folder  
+or you can download the built/published version from Github, here:  
+https://github.com/codeulike/crisscross/blob/master/Resources/PublishedWebApp_v0832.zip
 
 2) Find an IIS server and create a CrissCross Virtual Directory on it.
 If you use the IIS server on your SSRS server you've got more chance of getting impersonation working (see below) but apart from that, any IIS server will do.
