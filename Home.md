@@ -33,7 +33,7 @@ Current version is a Beta version of the software - most of the core features ar
 
 See [Getting Started](Getting-Started)
 
-See also general documentation at Documentation
+See also general documentation at [Documentation Index](Documentation-Index)
 
 ## Troubleshooting
 
