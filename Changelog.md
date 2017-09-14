@@ -17,17 +17,17 @@
 - parameterised item limits for slow browser mode in CrissCrossClient.js
 
 ### 0.8.2.9
-(05/Mar/2012)
-various improvements to handling of browsers with slow javascript (ie6, ie7, ie8):
---- warning message pops up in ie6 (because its untested as a client to-date)
---- client side will automatically switch to 'slow browser mode' if detects ie6, ie7 or ie8
---- slow browser mode = turns of jquery animations on the report page,
-and single-selects with > 300 items are rendered as standard html-select instead of fancy widget
-and multi-selects with > 200 items are rendered as tokeniser (type and choose) with option dual-list dialog
---- this.browserAdaptMode in CrissCrossClient.js can be altered to tune behaviour (see comments in CrissCrossClient.js)
---- bug where long selects were truncated when slow browser mode was on is fixed
---- help page and tour updated to reflect changes
---- slowBrowserMode no longer in web.config because client adapts itself
+(05/Mar/2012)  
+various improvements to handling of browsers with slow javascript (ie6, ie7, ie8):  
+--- warning message pops up in ie6 (because its untested as a client to-date)  
+--- client side will automatically switch to 'slow browser mode' if detects ie6, ie7 or ie8  
+--- slow browser mode = turns of jquery animations on the report page,  
+and single-selects with > 300 items are rendered as standard html-select instead of fancy widget  
+and multi-selects with > 200 items are rendered as tokeniser (type and choose) with option dual-list dialog  
+--- this.browserAdaptMode in CrissCrossClient.js can be altered to tune behaviour (see comments in CrissCrossClient.js)  
+--- bug where long selects were truncated when slow browser mode was on is fixed  
+--- help page and tour updated to reflect changes  
+--- slowBrowserMode no longer in web.config because client adapts itself  
 
 And also the following general changes:
 - picklists wider to make better use of screen space
