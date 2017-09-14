@@ -24,14 +24,14 @@ For IIS6 this means
 - Under 'authentication and access control' press Edit
 - Under Authenticated Access make sure 'Integrated Windows Authentication' is ticked, like so:
 
-![](files.codeulike.com/static/crisscross/IISauthentication.gif)
+![](http://files.codeulike.com/static/crisscross/IISauthentication.gif)
 
 For IIS7 this means
 - Make sure the Windows Authentication option is installed (its optional in IIS7), see http://www.iis.net/ConfigReference/system.webServer/security/authentication/windowsAuthentication
 - Click on the CrissCross app in IIS and then click the IIS -> Authentication option
 - Turn on Windows Authentication and ASP.NET Impersonation, like this:
 
-![](files.codeulike.com/static/crisscross/IIS7Authentication.gif)
+![](http://files.codeulike.com/static/crisscross/IIS7Authentication.gif)
 
 4. When running in impersonation mode, IIS checks the users access rights against the files in the Virtual Folder and its sub-folders. Hence for impersonation to work, all users must have Read/Read+Execute/List Folder Contents rights on the CrissCross virtual folder and its sub-folders. Usually the easiest way to do this is via the generic 'Users' group.
 
