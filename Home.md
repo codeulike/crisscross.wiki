@@ -31,7 +31,7 @@ Current version is a Beta version of the software - most of the core features ar
 
 ## Getting Started
 
-See Getting Started
+See [Getting Started](Getting-Started)
 
 See also general documentation at Documentation
 
