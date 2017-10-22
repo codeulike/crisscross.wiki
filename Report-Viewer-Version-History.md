@@ -11,7 +11,7 @@ Visual Studio 2010 - ReportViewer 10.0
 
 Sql Server 2012 - Report Viewer 11.0
 
-* Latest Version 11.0.2402.15 - Redistributable package [Report Viewer 2012 Runtime)(https://www.microsoft.com/en-gb/download/details.aspx?id=35747)
+* Latest Version 11.0.2402.15 - Redistributable package [Report Viewer 2012 Runtime](https://www.microsoft.com/en-gb/download/details.aspx?id=35747)
 
 Sql Server 2014 - Report Viewer 12.0
 
