@@ -22,3 +22,5 @@ Sql Server 2016 - Report Viewer 13.0
 
 
 Visual Studio 2017 - Report Viewer 14.0
+
+* Latest 14.0.802.134 - on [Nuget as 140.802.134](https://www.nuget.org/packages/Microsoft.ReportingServices.ReportViewerControl.WebForms/)
