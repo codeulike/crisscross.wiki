@@ -24,7 +24,7 @@ Visual Studio 2015 (Sql Server Data Tools) - Report Viewer 12.0.2402.15
 
 Sql Server 2016 - Report Viewer 13.0
 
-* On Nuget but Deprecated - on [Nuget as 130.1700.305](https://www.nuget.org/packages/Microsoft.ReportingServices.ReportViewerControl.WebForms.Preview/)
+* On Nuget but Deprecated - v13.0.1700.305 on [Nuget as 130.1700.305](https://www.nuget.org/packages/Microsoft.ReportingServices.ReportViewerControl.WebForms.Preview/)
 
 Visual Studio 2017 - Report Viewer 14.0
 
