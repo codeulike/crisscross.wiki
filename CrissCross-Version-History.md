@@ -4,7 +4,7 @@ This page gives a quick summary of major versions
 
 
 
-*V0.8.3.2 (Apr 2012)*
+## V0.8.3.2 (Apr 2012)
 
 See [Release here](https://github.com/codeulike/crisscross/releases/tag/v0.8.3.2)
 
