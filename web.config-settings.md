@@ -56,7 +56,7 @@ crisscross.ShowClientDebugLog
 - for debugging - if true, the Report page displays a debug log at the bottom of the page where the client-side javascript will write log messages
 
 crisscross.ReportHistoryFormat
-- If targeting SSRS 2005 rather than SSRS 2008, change this to "2005" - the SSRS execution log is a slightly different format for SSRS 2005
+- The default of "2008" will work for most versions of SSRS/SQL, including SSRS/SQL 2014 and later. If targeting SSRS 2005 change this to "2005" - the SSRS execution log is a slightly different format for SSRS 2005
 
 crisscross.StoreCrissCrossHistory
 - If set to true, and a database of the correct format is created (see Resources/CreateDatabase_CrissCrossHistory.sql script) then CrissCross will write details of each CrissCross report run to this database. A connection string must also be set, see below
