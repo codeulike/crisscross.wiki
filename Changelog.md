@@ -1,5 +1,16 @@
 ## Changelog
 
+### 0.9.0.1
+(24/Oct/2017)
+- moved from CodePlex to Github
+- upgraded to SQL/SSRS 2014
+- Changed ReportViewer to V11
+- Moved to .NET Framework 4.5.1
+- Moved to Visual Studio 2013 (should work OK with other versions)
+- Now using Nuget for some project dependencies
+
+See [Release here](https://github.com/codeulike/crisscross/releases/tag/v0.9.0.1)
+
 ### 0.8.3.2
 (02/Apr/2012)
 - corrected mistake in example ExtraConfig.xml
