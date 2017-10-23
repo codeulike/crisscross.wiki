@@ -63,6 +63,6 @@ ReportServerDb
 called ReportServer on the SSRS server. CrissCross uses this to fetch info about previous report runs from the
 report log - hence only the datareader role in necessary for the SQL user.
 
-For other options see [web.config settings]()
+For other options see [web.config settings](web.config-settings)
 
 7) That should be it; use a browser to navigate to the virtual directory and CrissCross should start running.
