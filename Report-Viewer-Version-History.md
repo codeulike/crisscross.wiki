@@ -8,6 +8,7 @@ Sql Server 2008 R2 - ReportViewer 9.0
 
 Visual Studio 2010 - ReportViewer 10.0
 
+* Latest Version 10.0.30319.1 - [Microsoft Report Viewer 2010 Redistributable Package](https://www.microsoft.com/en-gb/download/details.aspx?id=6442)
 
 Sql Server 2012 - Report Viewer 11.0
 
